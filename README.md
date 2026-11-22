@@ -4,6 +4,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2E,50:2563EB,100:93C5FD&height=210&section=header&text=ROHAN%20KASHYAP&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%7C%20Machine%20Learning%20%7C%20Data%20Science&descAlignY=58&descSize=17" width="100%" />
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/haydencbarnes/SnowOverlay/main/SnowOverlay.gif" width="100%" alt="Animated falling snow overlay" />
+</p>
+
 <p><strong>❄️ WINTER MODE ACTIVATED | LET IT SNOW ✨</strong><br/>May your ideas stay bright, your code stay cool, and your projects keep snowballing.</p>
 
 <a href="https://readme-typing-svg.demolab.com">
