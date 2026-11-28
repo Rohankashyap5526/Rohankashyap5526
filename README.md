@@ -47,7 +47,7 @@ I'm an **AI/ML & Data Science Developer** who enjoys turning ideas into practica
 
 ## 🧊 WHAT I BUILD
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
@@ -247,7 +247,7 @@ An analytics project exploring AI-assisted influencer recommendations and data-d
 
 <br/><br/>
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rohankashyap5526&bg_color=061629&color=9ADCFB&line=4D9CCB&point=EAF8FF&area=true&hide_border=true&custom_title=Winter%20Contribution%20Activity" alt="Contribution activity graph"/>
+<a href="https://github.com/Rohankashyap5526?tab=contributions">❄️ View my full GitHub contribution calendar</a>
 
 </div>
 
