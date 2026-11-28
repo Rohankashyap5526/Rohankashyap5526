@@ -8,7 +8,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2500&pause=800&color=9ADCFB&center=true&vCenter=true&repeat=true&width=850&height=55&lines=❄️+WELCOME+TO+MY+WINTER+CODE+WORLD;Building+AI-powered+products+that+solve+real+problems;Turning+data+into+insights+%7C+Ideas+into+applications;RAG+%7C+LLMs+%7C+Machine+Learning+%7C+Python" alt="Animated typing introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=9ADCFB&center=true&vCenter=true&repeat=true&width=900&height=60&lines=Welcome+to+my+Winter+Code+World;Building+AI-powered+products+that+solve+real+problems;Turning+data+into+insights+and+ideas+into+apps;RAG+%7C+LLMs+%7C+Machine+Learning+%7C+Python" alt="Animated typing introduction"/>
 
 <p>
   <a href="https://www.linkedin.com/in/rohan5526"><img src="https://img.shields.io/badge/LINKEDIN-Connect-1677B8?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
