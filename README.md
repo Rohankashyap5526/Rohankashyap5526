@@ -2,13 +2,15 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&text=ROHAN%20KASHYAP&fontSize=54&fontColor=EAF8FF&fontAlignY=38&desc=AI%20%2F%20ML%20%7C%20GENERATIVE%20AI%20%7C%20DATA%20SCIENCE&descAlignY=60&descSize=17&animation=twinkling&color=0:101A14,25:14532D,55:B91C1C,80:D4AF37,100:FFF4D6" alt="Animated festive Christmas profile header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&text=ROHAN%20KASHYAP&fontSize=54&fontColor=EAF8FF&fontAlignY=38&desc=AI%20%2F%20ML%20%7C%20GENERATIVE%20AI%20%7C%20DATA%20SCIENCE&descAlignY=60&descSize=17&animation=twinkling&color=0:0B1D13,15:14532D,35:166534,55:B91C1C,75:D4AF37,100:FFF4D6" alt="Animated festive Christmas profile header"/>
 
 <img width="100%" src="https://raw.githubusercontent.com/haydencbarnes/SnowOverlay/main/SnowOverlay.gif" alt="Festive falling snow animation"/>
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:B91C1C,25:D4AF37,50:166534,75:D4AF37,100:B91C1C&section=header&animation=twinkling" alt="Animated Christmas lights divider"/>
+
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=F5D76E&center=true&vCenter=true&repeat=true&width=900&height=60&lines=Welcome+to+my+Winter+Code+World;Building+AI-powered+products+that+solve+real+problems;Turning+data+into+insights+and+ideas+into+apps;RAG+%7C+LLMs+%7C+Machine+Learning+%7C+Python" alt="Animated typing introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=F5D76E&center=true&vCenter=true&repeat=true&width=900&height=60&lines=Merry+Christmas+%7C+Welcome+to+my+Code+World;Santa's+AI+Workshop+%7C+Building+Intelligent+Things;Spreading+Christmas+Cheer+with+Python+%26+AI;RAG+%7C+LLMs+%7C+Machine+Learning+%7C+Python;Ho+Ho+Ho+%21+Let%27s+Build+Something+Amazing" alt="Animated typing introduction"/>
 
 <p>
   <a href="https://www.linkedin.com/in/rohan5526"><img src="https://img.shields.io/badge/LINKEDIN-Connect-1677B8?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -20,6 +22,14 @@
 <img src="https://komarev.com/ghpvc/?username=Rohankashyap5526&style=for-the-badge&color=B91C1C&label=PROFILE+VISITORS"/>
 <img src="https://img.shields.io/github/followers/Rohankashyap5526?style=for-the-badge&color=166534&label=FOLLOWERS"/>
 <img src="https://img.shields.io/github/stars/Rohankashyap5526?style=for-the-badge&color=B91C1C&label=TOTAL+STARS"/>
+
+</div>
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=12&color=0:166534,25:D4AF37,50:B91C1C,75:D4AF37,100:166534&animation=twinkling" alt="Twinkling Christmas lights"/>
+
+**🎄 ❄️ 🎅 MERRY CHRISTMAS & HAPPY CODING 🎅 ❄️ 🎄**
 
 </div>
 
@@ -45,7 +55,7 @@ I'm an **AI/ML & Data Science Developer** who enjoys turning ideas into practica
 
 > **My workflow:** Understand → Explore → Build → Evaluate → Improve → Ship.
 
-## 🧊 WHAT I BUILD
+## 🎅 WHAT I BUILD
 
 <table width="100%">
 <tr>
@@ -94,7 +104,7 @@ I'm an **AI/ML & Data Science Developer** who enjoys turning ideas into practica
 </tr>
 </table>
 
-## ⚡ TECH ARSENAL
+## 🎁 TECH ARSENAL
 
 <div align="center">
 
@@ -104,15 +114,15 @@ I'm an **AI/ML & Data Science Developer** who enjoys turning ideas into practica
 
 **AI · ML · Data**
 
-<img src="https://img.shields.io/badge/Scikit--learn-397FA8?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-245B7A?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-397FA8?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-245B7A?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-397FA8?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-245B7A?style=for-the-badge&logo=chainlink&logoColor=white"/>
-<img src="https://img.shields.io/badge/FAISS-397FA8?style=for-the-badge&logo=meta&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hugging_Face-245B7A?style=for-the-badge&logo=huggingface&logoColor=white"/>
-<img src="https://img.shields.io/badge/Groq-163A59?style=for-the-badge&logo=groq&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--learn-B91C1C?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-166534?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-B91C1C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-166534?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-B91C1C?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-166534?style=for-the-badge&logo=chainlink&logoColor=white"/>
+<img src="https://img.shields.io/badge/FAISS-B91C1C?style=for-the-badge&logo=meta&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging_Face-166534?style=for-the-badge&logo=huggingface&logoColor=white"/>
+<img src="https://img.shields.io/badge/Groq-14532D?style=for-the-badge&logo=groq&logoColor=white"/>
 
 **Frameworks & APIs**
 
@@ -136,7 +146,7 @@ I'm an **AI/ML & Data Science Developer** who enjoys turning ideas into practica
 
 ---
 
-## 🚀 FEATURED BUILDS
+## 🎁 FEATURED BUILDS FROM MY WORKSHOP
 
 <table>
 <tr>
@@ -218,17 +228,17 @@ An analytics project exploring AI-assisted influencer recommendations and data-d
 
 ---
 
-## 🐍 THE CONTRIBUTION SNAKE
+## 🐍 THE CHRISTMAS CONTRIBUTION SNAKE
 
 <div align="center">
 
-*A festive little snake celebrating my GitHub contributions.*
+*Watch my contribution snake bring a little Christmas magic to the grid!*
 
 <img src="https://raw.githubusercontent.com/Rohankashyap5526/Rohankashyap5526/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake"/>
 
 </div>
 
-## 📊 GITHUB ACTIVITY — LIVE PANELS
+## ✨ GITHUB ACTIVITY — CHRISTMAS EDITION
 
 <div align="center">
 
@@ -251,7 +261,7 @@ An analytics project exploring AI-assisted influencer recommendations and data-d
 
 </div>
 
-## 🌌 CURRENTLY EXPLORING
+## 🎄 NORTH POLE AI WORKSHOP — CURRENTLY EXPLORING
 
 - Building reliable RAG pipelines and retrieval systems
 - Developing AI agents and practical LLM workflows
@@ -259,7 +269,7 @@ An analytics project exploring AI-assisted influencer recommendations and data-d
 - Creating useful analytics and data products
 - Building complete applications from backend to user interface
 
-## 🤝 CONNECT WITH ME
+## 🔔 CONNECT WITH ME
 
 <div align="center">
 
@@ -270,12 +280,14 @@ An analytics project exploring AI-assisted influencer recommendations and data-d
 
 <br/><br/>
 
-### 🎄 BUILD · LEARN · CELEBRATE · SHIP 🎄
+### 🎄 BUILD · LEARN · CELEBRATE · SHIP · REPEAT 🎄
 
 *Turning curiosity into working software — one project at a time.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:FFF4D6,25:D4AF37,60:B91C1C,100:101A14&animation=twinkling" alt="Animated Christmas footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:FFF4D6,20:D4AF37,40:166534,65:B91C1C,100:0B1D13&animation=twinkling" alt="Animated Christmas footer"/>
 
-<sub>🎅 Thanks for visiting my profile. Wishing you a Merry Christmas! 🎅</sub>
+<img width="100%" src="https://raw.githubusercontent.com/haydencbarnes/SnowOverlay/main/SnowOverlay.gif" alt="Snowfall over the Christmas footer"/>
+
+<sub>🎅 Thanks for visiting my profile. Wishing you a Merry Christmas filled with joy, peace and great code! 🎅</sub>
 
 </div>
