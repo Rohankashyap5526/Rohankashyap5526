@@ -1,14 +1,14 @@
-<!-- ADVANCED WINTER PROFILE | Rohan Kashyap -->
+<!-- CHRISTMAS PROFILE EDITION | Rohan Kashyap -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&text=ROHAN%20KASHYAP&fontSize=54&fontColor=EAF8FF&fontAlignY=38&desc=AI%20%2F%20ML%20%7C%20GENERATIVE%20AI%20%7C%20DATA%20SCIENCE&descAlignY=60&descSize=17&animation=twinkling&color=0:061629,25:123B5D,55:256D9B,80:8CCDF0,100:EAF8FF" alt="Animated icy blue profile header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&text=ROHAN%20KASHYAP&fontSize=54&fontColor=EAF8FF&fontAlignY=38&desc=AI%20%2F%20ML%20%7C%20GENERATIVE%20AI%20%7C%20DATA%20SCIENCE&descAlignY=60&descSize=17&animation=twinkling&color=0:101A14,25:14532D,55:B91C1C,80:D4AF37,100:FFF4D6" alt="Animated festive Christmas profile header"/>
 
-<img width="100%" src="https://raw.githubusercontent.com/haydencbarnes/SnowOverlay/main/SnowOverlay.gif" alt="Falling snow animation"/>
+<img width="100%" src="https://raw.githubusercontent.com/haydencbarnes/SnowOverlay/main/SnowOverlay.gif" alt="Festive falling snow animation"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=9ADCFB&center=true&vCenter=true&repeat=true&width=900&height=60&lines=Welcome+to+my+Winter+Code+World;Building+AI-powered+products+that+solve+real+problems;Turning+data+into+insights+and+ideas+into+apps;RAG+%7C+LLMs+%7C+Machine+Learning+%7C+Python" alt="Animated typing introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=F5D76E&center=true&vCenter=true&repeat=true&width=900&height=60&lines=Welcome+to+my+Winter+Code+World;Building+AI-powered+products+that+solve+real+problems;Turning+data+into+insights+and+ideas+into+apps;RAG+%7C+LLMs+%7C+Machine+Learning+%7C+Python" alt="Animated typing introduction"/>
 
 <p>
   <a href="https://www.linkedin.com/in/rohan5526"><img src="https://img.shields.io/badge/LINKEDIN-Connect-1677B8?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -17,9 +17,9 @@
   <a href="https://github.com/Rohankashyap5526"><img src="https://img.shields.io/badge/GITHUB-Follow-102A43?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=Rohankashyap5526&style=for-the-badge&color=397FA8&label=PROFILE+VISITORS"/>
-<img src="https://img.shields.io/github/followers/Rohankashyap5526?style=for-the-badge&color=245B7A&label=FOLLOWERS"/>
-<img src="https://img.shields.io/github/stars/Rohankashyap5526?style=for-the-badge&color=397FA8&label=TOTAL+STARS"/>
+<img src="https://komarev.com/ghpvc/?username=Rohankashyap5526&style=for-the-badge&color=B91C1C&label=PROFILE+VISITORS"/>
+<img src="https://img.shields.io/github/followers/Rohankashyap5526?style=for-the-badge&color=166534&label=FOLLOWERS"/>
+<img src="https://img.shields.io/github/stars/Rohankashyap5526?style=for-the-badge&color=B91C1C&label=TOTAL+STARS"/>
 
 </div>
 
@@ -27,11 +27,11 @@
 
 <div align="center">
 
-## ❄️ THE DEVELOPER BEHIND THE CODE
+## 🎄 THE DEVELOPER BEHIND THE CODE
 
 **Rohan Kashyap** · Data Science Engineer · AI/ML Developer
 
-*Cold ideas. Cool code. Warm impact.*
+*Festive vibes. Clean code. Meaningful impact.*
 
 </div>
 
@@ -222,7 +222,7 @@ An analytics project exploring AI-assisted influencer recommendations and data-d
 
 <div align="center">
 
-*My GitHub contributions, transformed into a little animated visitor.*
+*A festive little snake celebrating my GitHub contributions.*
 
 <img src="https://raw.githubusercontent.com/Rohankashyap5526/Rohankashyap5526/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake"/>
 
@@ -238,16 +238,16 @@ An analytics project exploring AI-assisted influencer recommendations and data-d
 
 <br/><br/>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Rohankashyap5526&show_icons=true&theme=algolia&hide_border=true&bg_color=061629&title_color=9ADCFB&icon_color=6AAED6&text_color=EAF8FF&rank_icon=github" alt="GitHub stats"/>
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohankashyap5526&layout=compact&theme=algolia&hide_border=true&bg_color=061629&title_color=9ADCFB&text_color=EAF8FF" alt="Top languages"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=Rohankashyap5526&show_icons=true&theme=algolia&hide_border=true&bg_color=101A14&title_color=F5D76E&icon_color=D4AF37&text_color=FFF4D6&rank_icon=github" alt="GitHub stats"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohankashyap5526&layout=compact&theme=algolia&hide_border=true&bg_color=101A14&title_color=F5D76E&text_color=FFF4D6" alt="Top languages"/>
 
 <br/><br/>
 
-<img width="96%" src="https://github-readme-streak-stats.herokuapp.com/?user=Rohankashyap5526&theme=algolia&hide_border=true&background=061629&ring=8CCDF0&fire=EAF8FF&currStreakLabel=9ADCFB&sideLabels=9ADCFB&dates=8AAFC5" alt="Contribution streak"/>
+<img width="96%" src="https://github-readme-streak-stats.herokuapp.com/?user=Rohankashyap5526&theme=algolia&hide_border=true&background=101A14&ring=D4AF37&fire=B91C1C&currStreakLabel=F5D76E&sideLabels=F5D76E&dates=D4AF37" alt="Contribution streak"/>
 
 <br/><br/>
 
-<a href="https://github.com/Rohankashyap5526?tab=contributions">❄️ View my full GitHub contribution calendar</a>
+<a href="https://github.com/Rohankashyap5526?tab=contributions">🎄 View my full GitHub contribution calendar</a>
 
 </div>
 
@@ -270,12 +270,12 @@ An analytics project exploring AI-assisted influencer recommendations and data-d
 
 <br/><br/>
 
-### ❄️ BUILD · LEARN · ITERATE · SHIP ❄️
+### 🎄 BUILD · LEARN · CELEBRATE · SHIP 🎄
 
 *Turning curiosity into working software — one project at a time.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:EAF8FF,25:8CCDF0,60:256D9B,100:061629&animation=twinkling" alt="Animated winter footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:FFF4D6,25:D4AF37,60:B91C1C,100:101A14&animation=twinkling" alt="Animated Christmas footer"/>
 
-<sub>☃️ Thanks for visiting my profile. Have a cool day! ☃️</sub>
+<sub>🎅 Thanks for visiting my profile. Wishing you a Merry Christmas! 🎅</sub>
 
 </div>
