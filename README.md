@@ -4,8 +4,6 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&text=ROHAN%20KASHYAP&fontSize=54&fontColor=EAF8FF&fontAlignY=38&desc=AI%20%2F%20ML%20%7C%20GENERATIVE%20AI%20%7C%20DATA%20SCIENCE&descAlignY=60&descSize=17&animation=twinkling&color=0:0B1D13,15:14532D,35:166534,55:B91C1C,75:D4AF37,100:FFF4D6" alt="Animated festive Christmas profile header"/>
 
-<img width="100%" src="https://raw.githubusercontent.com/haydencbarnes/SnowOverlay/main/SnowOverlay.gif" alt="Festive falling snow animation"/>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:B91C1C,25:D4AF37,50:166534,75:D4AF37,100:B91C1C&section=header&animation=twinkling" alt="Animated Christmas lights divider"/>
 
 <br/>
@@ -285,8 +283,6 @@ An analytics project exploring AI-assisted influencer recommendations and data-d
 *Turning curiosity into working software — one project at a time.*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:FFF4D6,20:D4AF37,40:166534,65:B91C1C,100:0B1D13&animation=twinkling" alt="Animated Christmas footer"/>
-
-<img width="100%" src="https://raw.githubusercontent.com/haydencbarnes/SnowOverlay/main/SnowOverlay.gif" alt="Snowfall over the Christmas footer"/>
 
 <sub>🎅 Thanks for visiting my profile. Wishing you a Merry Christmas filled with joy, peace and great code! 🎅</sub>
 
