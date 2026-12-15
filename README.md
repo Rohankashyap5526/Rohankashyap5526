@@ -10,6 +10,9 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=F5D76E&center=true&vCenter=true&repeat=true&width=900&height=60&lines=Merry+Christmas+%7C+Welcome+to+my+Code+World;Santa's+AI+Workshop+%7C+Building+Intelligent+Things;Spreading+Christmas+Cheer+with+Python+%26+AI;RAG+%7C+LLMs+%7C+Machine+Learning+%7C+Python;Ho+Ho+Ho+%21+Let%27s+Build+Something+Amazing" alt="Animated typing introduction"/>
 
+<img width="100%" src="https://raw.githubusercontent.com/Rohankashyap5526/Rohankashyap5526/main/santa-animation.svg" alt="Animated Santa Claus flying across the Christmas night sky"/>
+
+
 <p>
   <a href="https://www.linkedin.com/in/rohan5526"><img src="https://img.shields.io/badge/LINKEDIN-Connect-1677B8?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:rohankashyap1063@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Let's_Talk-397FA8?style=for-the-badge&logo=gmail&logoColor=white"/></a>
