@@ -12,6 +12,10 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/Rohankashyap5526/Rohankashyap5526/main/santa-animation.svg" alt="Animated Santa Claus flying across the Christmas night sky"/>
 
+<img width="100%" src="https://raw.githubusercontent.com/Rohankashyap5526/Rohankashyap5526/main/avengers-doomsday-banner.svg" alt="Animated Avengers Doomsday inspired cosmic banner"/>
+
+<p><b>🎅 CHRISTMAS MAGIC × 🛡️ AVENGERS: DOOMSDAY — HOLIDAY MULTIVERSE EDITION</b></p>
+
 
 <p>
   <a href="https://www.linkedin.com/in/rohan5526"><img src="https://img.shields.io/badge/LINKEDIN-Connect-1677B8?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
