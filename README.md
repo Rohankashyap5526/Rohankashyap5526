@@ -12,7 +12,7 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/Rohankashyap5526/Rohankashyap5526/main/santa-animation.svg" alt="Animated Santa Claus flying across the Christmas night sky"/>
 
-<img width="100%" src="https://raw.githubusercontent.com/Rohankashyap5526/Rohankashyap5526/main/avengers-doomsday-banner.svg" alt="Animated Avengers Doomsday inspired cosmic banner"/>
+<img width="100%" src="https://raw.githubusercontent.com/Rohankashyap5526/Rohankashyap5526/main/avengers-doomsday-banner.svg" alt="Animated Avengers Doomsday banner with a lightning-powered armored hero and a hooded metal-mask villain"/>
 
 <p><b>🎅 CHRISTMAS MAGIC × 🛡️ AVENGERS: DOOMSDAY — HOLIDAY MULTIVERSE EDITION</b></p>
 
