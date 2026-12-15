@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#05070d"/><stop offset=".52" stop-color="#1b1019"/><stop offset="1" stop-color="#080b14"/></linearGradient>
+ <radialGradient id="core"><stop stop-color="#ffcc66" stop-opacity=".95"/><stop offset=".25" stop-color="#e23a32" stop-opacity=".55"/><stop offset="1" stop-color="#8b101d" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="8"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1100" height="250" rx="18" fill="url(#bg)"/>
+<ellipse cx="550" cy="125" rx="260" ry="135" fill="url(#core)" filter="url(#blur)"/>
+<g fill="#fff"><circle cx="85" cy="40" r="1.5"/><circle cx="190" cy="190" r="1.3"/><circle cx="340" cy="55" r="1.4"/><circle cx="770" cy="45" r="1.5"/><circle cx="960" cy="185" r="1.4"/><circle cx="1020" cy="60" r="1.2"/></g>
+<g stroke="#e64b3c" fill="none" opacity=".75">
+ <path d="M0 190 Q230 105 410 160 T780 145 T1100 90" stroke-width="2"/>
+ <path d="M0 210 Q230 125 410 180 T780 165 T1100 110" stroke-width="1"/>
+</g>
+<g transform="translate(550 125)" filter="url(#glow)">
+ <circle r="79" fill="none" stroke="#b71c2c" stroke-width="2" opacity=".8"><animate attributeName="r" values="67;91;67" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;.2;.8" dur="4s" repeatCount="indefinite"/></circle>
+ <circle r="56" fill="none" stroke="#f0b35a" stroke-width="1.5" stroke-dasharray="9 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/></circle>
+ <path d="M0 -43 L13 -12 L44 -12 L19 7 L29 39 L0 20 L-29 39 L-19 7 L-44 -12 L-13 -12Z" fill="#161b28" stroke="#d7a45a" stroke-width="2"/>
+ <path d="M-13 -9 L0 -28 L13 -9 L9 11 L0 18 L-9 11Z" fill="#a92732" opacity=".9"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+ <text x="550" y="45" fill="#e8b66b" font-size="13" letter-spacing="7">A NEW THREAT RISES</text>
+ <text x="550" y="183" fill="#fff3e2" font-size="42" font-weight="800" letter-spacing="5">AVENGERS</text>
+ <text x="550" y="216" fill="#e64b3c" font-size="22" font-weight="700" letter-spacing="12">DOOMSDAY</text>
+</g>
+<g fill="#ffcf83" opacity=".8">
+ <circle cx="120" cy="130" r="2"><animate attributeName="opacity" values=".1;1;.1" dur="2s" repeatCount="indefinite"/></circle>
+ <circle cx="970" cy="100" r="2"><animate attributeName="opacity" values="1;.1;1" dur="2.7s" repeatCount="indefinite"/></circle>
+ <circle cx="290" cy="90" r="1.5"><animate attributeName="cy" values="90;70;90" dur="3s" repeatCount="indefinite"/></circle>
+ <circle cx="820" cy="175" r="1.5"><animate attributeName="cy" values="175;155;175" dur="3.5s" repeatCount="indefinite"/></circle>
+</g>
+</svg>
