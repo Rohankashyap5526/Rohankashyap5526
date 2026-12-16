@@ -151,6 +151,20 @@ I'm an **AI/ML & Data Science Developer** who enjoys turning ideas into practica
 
 ---
 
+## 🎮 FEATURED LINKEDIN POST — GRAND THEFT AUTO VI
+
+<div align="center">
+
+<a href="https://www.linkedin.com/posts/gta6-ugcPost-7529030472308367360-CDCG/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAD0yyDQBiVBEqzt25B0b6vQktm-TB590DDk">
+  <img src="https://img.shields.io/badge/LINKEDIN-View_GTA_VI_Post-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="View GTA VI LinkedIn post"/>
+</a>
+
+*Check out this featured GTA VI post on LinkedIn.*
+
+</div>
+
+---
+
 ## 🎁 FEATURED BUILDS FROM MY WORKSHOP
 
 <table>
