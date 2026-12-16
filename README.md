@@ -151,20 +151,6 @@ I'm an **AI/ML & Data Science Developer** who enjoys turning ideas into practica
 
 ---
 
-## 🎮 GTA VI — ANIMATED CONTRIBUTION DRIVE
-
-<div align="center">
-
-<a href="https://www.linkedin.com/posts/gta6-ugcPost-7529030472308367360-CDCG/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAD0yyDQBiVBEqzt25B0b6vQktm-TB590DDk">
-  <img width="100%" src="https://raw.githubusercontent.com/Rohankashyap5526/Rohankashyap5526/main/gta6-contribution-animation.svg" alt="Animated blue sports car driving across a neon GitHub contribution grid — click to open the GTA VI LinkedIn post"/>
-</a>
-
-*Click the animation to open the original GTA VI LinkedIn post.*
-
-</div>
-
----
-
 ## 🎁 FEATURED BUILDS FROM MY WORKSHOP
 
 <table>
