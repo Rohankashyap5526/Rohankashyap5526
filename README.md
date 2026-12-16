@@ -151,6 +151,16 @@ I'm an **AI/ML & Data Science Developer** who enjoys turning ideas into practica
 
 ---
 
+## 🎮 GTA VI — ANIMATED VIDEO
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/Rohankashyap5526/Rohankashyap5526/main/output_progressive_654fa493-2392-4a99-8770-dce33c8c4a43.gif" alt="GTA VI animated GIF"/>
+
+</div>
+
+---
+
 ## 🎁 FEATURED BUILDS FROM MY WORKSHOP
 
 <table>
