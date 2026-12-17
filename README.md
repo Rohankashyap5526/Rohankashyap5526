@@ -14,7 +14,7 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/Rohankashyap5526/Rohankashyap5526/main/doomsday-banner.svg" alt="Thor and Doctor Doom cinematic photo banner for Avengers Doomsday"/>
 
-<p><b>🎅 CHRISTMAS MAGIC × 🛡️ AVENGERS: DOOMSDAY — HOLIDAY MULTIVERSE EDITION</b></p>
+<!-- <p><b>🎅 CHRISTMAS MAGIC × 🛡️ AVENGERS: DOOMSDAY — HOLIDAY MULTIVERSE EDITION</b></p> -->
 
 
 <p>
