@@ -60,7 +60,7 @@ I'm an **AI/ML & Data Science Developer** who enjoys turning ideas into practica
 
 > **My workflow:** Understand → Explore → Build → Evaluate → Improve → Ship.
 
-## 🎅 WHAT I BUILD
+##  WHAT I BUILD
 
 <table width="100%">
 <tr>
