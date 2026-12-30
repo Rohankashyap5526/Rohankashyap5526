@@ -74,4 +74,4 @@ An analytics project exploring AI-assisted influencer recommendations and data-d
 
 ---
 
-I focus on building reliable, useful software and continuously improving through hands-on engineering.
+I focus on building reliable, useful software and continuously improving through hands on engineering.
